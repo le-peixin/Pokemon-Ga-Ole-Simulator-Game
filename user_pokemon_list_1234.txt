@@ -1,0 +1,9 @@
+Pokemon{name='minun', health=40, attack=50, defense=75, stars=2, types=[electric], speed=0, special attack=85, specialDefense=95}
+Pokemon{name='azumarill', types=[water, water, fairy], stars=2, health=50, attack=85, defense=65, speed=0, specialAttack=3, specialDefense=53, habitatId=0}
+Pokemon{name='typhlosion', health=84, attack=78, defense=109, stars=3, types=[fire], speed=8, special attack=85, specialDefense=100}
+Pokemon{name='hitmontop', health=50, attack=95, defense=95, stars=3, types=[fighting], speed=70, special attack=35, specialDefense=110}
+Pokemon{name='shuppet', health=44, attack=75, defense=35, stars=2, types=[ghost], speed=45, special attack=63, specialDefense=33}
+Pokemon{name='tentacool', health=40, attack=40, defense=35, stars=2, types=[water, poison], speed=70, special attack=50, specialDefense=100}
+Pokemon{name='mawile', health=50, attack=85, defense=85, stars=3, types=[steel, fairy], speed=50, special attack=55, specialDefense=55}
+Pokemon{name='loudred', health=84, attack=71, defense=43, stars=3, types=[normal], speed=48, special attack=71, specialDefense=43}
+Pokemon{name='blaziken', types=[fire, fighting], stars=4, health=80, attack=125, defense=75, speed=80, specialAttack=113, specialDefense=73, habitatId=3}

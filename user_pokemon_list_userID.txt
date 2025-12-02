@@ -1,0 +1,1 @@
+Pokemon{name='onix', health=0, attack=45, defense=160, stars=3, types=[rock, ground], speed=70, special attack=30, specialDefense=45}

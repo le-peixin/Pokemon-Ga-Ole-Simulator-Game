@@ -1,0 +1,382 @@
+Pokemon{name='zubat', health=40, attack=45, defense=35, stars=1, types=[poison, flying], speed=55, specialAttack=30, specialDefense=40, habitatId=1}
+Pokemon{name='diglett', health=10, attack=55, defense=25, stars=2, types=[ground], speed=95, specialAttack=35, specialDefense=45, habitatId=1}
+Pokemon{name='golbat', health=75, attack=80, defense=70, stars=3, types=[poison, flying], speed=90, specialAttack=65, specialDefense=75, habitatId=1}
+Pokemon{name='dugtrio', health=35, attack=100, defense=50, stars=3, types=[ground], speed=120, specialAttack=50, specialDefense=70, habitatId=1}
+Pokemon{name='gastly', health=30, attack=35, defense=30, stars=2, types=[ghost, poison], speed=80, specialAttack=100, specialDefense=35, habitatId=1}
+Pokemon{name='onix', health=35, attack=45, defense=160, stars=3, types=[rock, ground], speed=70, specialAttack=30, specialDefense=45, habitatId=1}
+Pokemon{name='haunter', health=45, attack=50, defense=45, stars=3, types=[ghost, poison], speed=95, specialAttack=115, specialDefense=55, habitatId=1}
+Pokemon{name='gengar', health=60, attack=65, defense=60, stars=3, types=[ghost, poison], speed=110, specialAttack=130, specialDefense=75, habitatId=1}
+Pokemon{name='misdreavus', health=60, attack=60, defense=60, stars=3, types=[ghost], speed=85, specialAttack=85, specialDefense=85, habitatId=1}
+Pokemon{name='dunsparce', health=100, attack=70, defense=70, stars=3, types=[normal], speed=45, specialAttack=65, specialDefense=65, habitatId=1}
+Pokemon{name='swinub', health=50, attack=50, defense=40, stars=1, types=[ice, ground], speed=50, specialAttack=30, specialDefense=30, habitatId=1}
+Pokemon{name='crobat', health=85, attack=90, defense=80, stars=4, types=[poison, flying], speed=130, specialAttack=70, specialDefense=80, habitatId=1}
+Pokemon{name='wobbuffet', health=190, attack=33, defense=58, stars=3, types=[psychic], speed=33, specialAttack=33, specialDefense=58, habitatId=1}
+Pokemon{name='steelix', health=75, attack=85, defense=200, stars=4, types=[steel, ground], speed=30, specialAttack=55, specialDefense=65, habitatId=1}
+Pokemon{name='piloswine', health=100, attack=100, defense=80, stars=3, types=[ice, ground], speed=50, specialAttack=60, specialDefense=60, habitatId=1}
+Pokemon{name='whismur', health=64, attack=51, defense=23, stars=1, types=[normal], speed=28, specialAttack=51, specialDefense=23, habitatId=1}
+Pokemon{name='nosepass', health=30, attack=45, defense=135, stars=3, types=[rock], speed=30, specialAttack=45, specialDefense=90, habitatId=1}
+Pokemon{name='loudred', health=84, attack=71, defense=43, stars=3, types=[normal], speed=48, specialAttack=71, specialDefense=43, habitatId=1}
+Pokemon{name='exploud', health=104, attack=91, defense=63, stars=3, types=[normal], speed=68, specialAttack=91, specialDefense=73, habitatId=1}
+Pokemon{name='sableye', health=50, attack=75, defense=75, stars=3, types=[dark, ghost], speed=50, specialAttack=65, specialDefense=65, habitatId=1}
+Pokemon{name='mawile', health=50, attack=85, defense=85, stars=3, types=[steel, fairy], speed=50, specialAttack=55, specialDefense=55, habitatId=1}
+Pokemon{name='lunatone', health=90, attack=55, defense=65, stars=3, types=[rock, psychic], speed=70, specialAttack=95, specialDefense=85, habitatId=1}
+Pokemon{name='solrock', health=90, attack=95, defense=85, stars=3, types=[rock, psychic], speed=70, specialAttack=55, specialDefense=65, habitatId=1}
+Pokemon{name='wynaut', health=95, attack=23, defense=48, stars=2, types=[psychic], speed=23, specialAttack=23, specialDefense=48, habitatId=1}
+Pokemon{name='snorunt', health=50, attack=50, defense=50, stars=2, types=[ice], speed=50, specialAttack=50, specialDefense=50, habitatId=1}
+Pokemon{name='glalie', health=80, attack=80, defense=80, stars=3, types=[ice], speed=80, specialAttack=80, specialDefense=80, habitatId=1}
+Pokemon{name='regirock', health=80, attack=100, defense=200, stars=5, types=[rock], speed=50, specialAttack=50, specialDefense=100, habitatId=1}
+Pokemon{name='regice', health=80, attack=50, defense=100, stars=5, types=[ice], speed=50, specialAttack=100, specialDefense=200, habitatId=1}
+Pokemon{name='registeel', health=80, attack=75, defense=150, stars=5, types=[steel], speed=50, specialAttack=75, specialDefense=150, habitatId=1}
+Pokemon{name='caterpie', health=45, attack=30, defense=35, stars=1, types=[bug], speed=45, specialAttack=20, specialDefense=20, habitatId=2}
+Pokemon{name='weedle', health=40, attack=35, defense=30, stars=1, types=[bug, poison], speed=50, specialAttack=20, specialDefense=20, habitatId=2}
+Pokemon{name='pidgey', health=40, attack=45, defense=40, stars=2, types=[normal, flying], speed=56, specialAttack=35, specialDefense=35, habitatId=2}
+Pokemon{name='paras', health=35, attack=70, defense=55, stars=2, types=[bug, grass], speed=25, specialAttack=45, specialDefense=55, habitatId=2}
+Pokemon{name='venonat', health=60, attack=55, defense=50, stars=2, types=[bug, poison], speed=45, specialAttack=40, specialDefense=55, habitatId=2}
+Pokemon{name='bellsprout', health=50, attack=75, defense=35, stars=2, types=[grass, poison], speed=40, specialAttack=70, specialDefense=30, habitatId=2}
+Pokemon{name='metapod', health=50, attack=20, defense=55, stars=1, types=[bug], speed=30, specialAttack=25, specialDefense=25, habitatId=2}
+Pokemon{name='butterfree', health=60, attack=45, defense=50, stars=3, types=[bug, flying], speed=70, specialAttack=90, specialDefense=80, habitatId=2}
+Pokemon{name='kakuna', health=45, attack=25, defense=50, stars=1, types=[bug, poison], speed=35, specialAttack=25, specialDefense=25, habitatId=2}
+Pokemon{name='beedrill', health=65, attack=90, defense=40, stars=3, types=[bug, poison], speed=75, specialAttack=45, specialDefense=80, habitatId=2}
+Pokemon{name='pidgeotto', health=63, attack=60, defense=55, stars=2, types=[normal, flying], speed=71, specialAttack=50, specialDefense=50, habitatId=2}
+Pokemon{name='pidgeot', health=83, attack=80, defense=75, stars=3, types=[normal, flying], speed=101, specialAttack=70, specialDefense=70, habitatId=2}
+Pokemon{name='pikachu', health=35, attack=55, defense=40, stars=2, types=[electric], speed=90, specialAttack=50, specialDefense=50, habitatId=2}
+Pokemon{name='raichu', health=60, attack=90, defense=55, stars=3, types=[electric], speed=110, specialAttack=90, specialDefense=80, habitatId=2}
+Pokemon{name='parasect', health=60, attack=95, defense=80, stars=3, types=[bug, grass], speed=30, specialAttack=60, specialDefense=80, habitatId=2}
+Pokemon{name='venomoth', health=70, attack=65, defense=60, stars=3, types=[bug, poison], speed=90, specialAttack=90, specialDefense=75, habitatId=2}
+Pokemon{name='weepinbell', health=65, attack=90, defense=50, stars=3, types=[grass, poison], speed=55, specialAttack=85, specialDefense=45, habitatId=2}
+Pokemon{name='victreebel', health=80, attack=105, defense=65, stars=3, types=[grass, poison], speed=70, specialAttack=100, specialDefense=70, habitatId=2}
+Pokemon{name='exeggcute', health=60, attack=40, defense=80, stars=2, types=[grass, psychic], speed=40, specialAttack=60, specialDefense=45, habitatId=2}
+Pokemon{name='pinsir', health=65, attack=125, defense=100, stars=3, types=[bug], speed=85, specialAttack=55, specialDefense=70, habitatId=2}
+Pokemon{name='exeggutor', health=95, attack=95, defense=85, stars=4, types=[grass, psychic], speed=55, specialAttack=125, specialDefense=75, habitatId=2}
+Pokemon{name='hoothoot', health=60, attack=30, defense=30, stars=2, types=[normal, flying], speed=50, specialAttack=36, specialDefense=56, habitatId=2}
+Pokemon{name='ledyba', health=40, attack=20, defense=30, stars=2, types=[bug, flying], speed=55, specialAttack=40, specialDefense=80, habitatId=2}
+Pokemon{name='spinarak', health=40, attack=60, defense=40, stars=1, types=[bug, poison], speed=30, specialAttack=40, specialDefense=40, habitatId=2}
+Pokemon{name='pichu', health=20, attack=40, defense=15, stars=1, types=[electric], speed=60, specialAttack=35, specialDefense=35, habitatId=2}
+Pokemon{name='togepi', health=35, attack=20, defense=65, stars=1, types=[normal, fairy], speed=20, specialAttack=40, specialDefense=65, habitatId=2}
+Pokemon{name='natu', health=40, attack=50, defense=45, stars=2, types=[psychic, flying], speed=70, specialAttack=70, specialDefense=45, habitatId=2}
+Pokemon{name='aipom', health=55, attack=70, defense=55, stars=3, types=[normal], speed=85, specialAttack=40, specialDefense=55, habitatId=2}
+Pokemon{name='yanma', health=65, attack=65, defense=45, stars=3, types=[bug, flying], speed=95, specialAttack=75, specialDefense=45, habitatId=2}
+Pokemon{name='murkrow', health=60, attack=85, defense=42, stars=3, types=[dark, flying], speed=91, specialAttack=85, specialDefense=42, habitatId=2}
+Pokemon{name='pineco', health=50, attack=65, defense=90, stars=2, types=[bug], speed=15, specialAttack=35, specialDefense=35, habitatId=2}
+Pokemon{name='heracross', health=80, attack=125, defense=75, stars=3, types=[bug, fighting], speed=85, specialAttack=40, specialDefense=95, habitatId=2}
+Pokemon{name='sneasel', health=55, attack=95, defense=55, stars=3, types=[dark, ice], speed=115, specialAttack=35, specialDefense=75, habitatId=2}
+Pokemon{name='noctowl', health=100, attack=50, defense=50, stars=3, types=[normal, flying], speed=70, specialAttack=86, specialDefense=96, habitatId=2}
+Pokemon{name='ledian', health=55, attack=35, defense=50, stars=3, types=[bug, flying], speed=85, specialAttack=55, specialDefense=110, habitatId=2}
+Pokemon{name='ariados', health=70, attack=90, defense=70, stars=3, types=[bug, poison], speed=40, specialAttack=60, specialDefense=70, habitatId=2}
+Pokemon{name='togetic', health=55, attack=40, defense=85, stars=3, types=[normal, flying, fairy, flying], speed=40, specialAttack=80, specialDefense=105, habitatId=2}
+Pokemon{name='xatu', health=65, attack=75, defense=70, stars=3, types=[psychic, flying], speed=95, specialAttack=95, specialDefense=70, habitatId=2}
+Pokemon{name='sudowoodo', health=70, attack=100, defense=115, stars=3, types=[rock], speed=30, specialAttack=30, specialDefense=65, habitatId=2}
+Pokemon{name='forretress', health=75, attack=90, defense=140, stars=3, types=[bug, steel], speed=40, specialAttack=60, specialDefense=60, habitatId=2}
+Pokemon{name='stantler', health=73, attack=95, defense=62, stars=3, types=[normal], speed=85, specialAttack=85, specialDefense=65, habitatId=2}
+Pokemon{name='celebi', health=100, attack=100, defense=100, stars=5, types=[psychic, grass], speed=100, specialAttack=100, specialDefense=100, habitatId=2}
+Pokemon{name='treecko', health=40, attack=45, defense=35, stars=2, types=[grass], speed=70, specialAttack=65, specialDefense=55, habitatId=2}
+Pokemon{name='wurmple', health=45, attack=45, defense=35, stars=1, types=[bug], speed=20, specialAttack=20, specialDefense=30, habitatId=2}
+Pokemon{name='seedot', health=40, attack=40, defense=50, stars=1, types=[grass], speed=30, specialAttack=30, specialDefense=30, habitatId=2}
+Pokemon{name='shroomish', health=60, attack=40, defense=60, stars=2, types=[grass], speed=35, specialAttack=40, specialDefense=60, habitatId=2}
+Pokemon{name='slakoth', health=60, attack=60, defense=60, stars=2, types=[normal], speed=30, specialAttack=35, specialDefense=35, habitatId=2}
+Pokemon{name='nincada', health=31, attack=45, defense=90, stars=2, types=[bug, ground], speed=40, specialAttack=30, specialDefense=30, habitatId=2}
+Pokemon{name='skitty', health=50, attack=45, defense=45, stars=2, types=[normal], speed=50, specialAttack=35, specialDefense=35, habitatId=2}
+Pokemon{name='grovyle', health=50, attack=65, defense=45, stars=3, types=[grass], speed=95, specialAttack=85, specialDefense=65, habitatId=2}
+Pokemon{name='sceptile', health=70, attack=85, defense=65, stars=4, types=[grass], speed=120, specialAttack=105, specialDefense=85, habitatId=2}
+Pokemon{name='silcoon', health=50, attack=35, defense=55, stars=1, types=[bug], speed=15, specialAttack=25, specialDefense=25, habitatId=2}
+Pokemon{name='beautifly', health=60, attack=70, defense=50, stars=3, types=[bug, flying], speed=65, specialAttack=100, specialDefense=50, habitatId=2}
+Pokemon{name='cascoon', health=50, attack=35, defense=55, stars=1, types=[bug], speed=15, specialAttack=25, specialDefense=25, habitatId=2}
+Pokemon{name='dustox', health=60, attack=50, defense=70, stars=3, types=[bug, poison], speed=65, specialAttack=50, specialDefense=90, habitatId=2}
+Pokemon{name='nuzleaf', health=70, attack=70, defense=40, stars=2, types=[grass, dark], speed=60, specialAttack=60, specialDefense=40, habitatId=2}
+Pokemon{name='shiftry', health=90, attack=100, defense=60, stars=3, types=[grass, dark], speed=80, specialAttack=90, specialDefense=60, habitatId=2}
+Pokemon{name='breloom', health=60, attack=130, defense=80, stars=3, types=[grass, fighting], speed=70, specialAttack=60, specialDefense=60, habitatId=2}
+Pokemon{name='vigoroth', health=80, attack=80, defense=80, stars=3, types=[normal], speed=90, specialAttack=55, specialDefense=55, habitatId=2}
+Pokemon{name='slaking', health=150, attack=160, defense=100, stars=5, types=[normal], speed=100, specialAttack=95, specialDefense=65, habitatId=2}
+Pokemon{name='ninjask', health=61, attack=90, defense=45, stars=3, types=[bug, flying], speed=160, specialAttack=50, specialDefense=50, habitatId=2}
+Pokemon{name='shedinja', health=1, attack=90, defense=45, stars=1, types=[bug, ghost], speed=40, specialAttack=30, specialDefense=30, habitatId=2}
+Pokemon{name='volbeat', health=65, attack=73, defense=75, stars=3, types=[bug], speed=85, specialAttack=47, specialDefense=85, habitatId=2}
+Pokemon{name='illumise', health=65, attack=47, defense=75, stars=3, types=[bug], speed=85, specialAttack=73, specialDefense=85, habitatId=2}
+Pokemon{name='swablu', health=45, attack=40, defense=60, stars=2, types=[normal, flying], speed=50, specialAttack=40, specialDefense=75, habitatId=2}
+Pokemon{name='kecleon', health=60, attack=90, defense=70, stars=3, types=[normal], speed=40, specialAttack=60, specialDefense=120, habitatId=2}
+Pokemon{name='duskull', health=20, attack=40, defense=90, stars=2, types=[ghost], speed=25, specialAttack=30, specialDefense=90, habitatId=2}
+Pokemon{name='tropius', health=99, attack=68, defense=83, stars=3, types=[grass, flying], speed=51, specialAttack=72, specialDefense=87, habitatId=2}
+Pokemon{name='altaria', health=75, attack=70, defense=90, stars=3, types=[dragon, flying], speed=80, specialAttack=70, specialDefense=105, habitatId=2}
+Pokemon{name='dusclops', health=40, attack=70, defense=130, stars=3, types=[ghost], speed=25, specialAttack=60, specialDefense=130, habitatId=2}
+Pokemon{name='delcatty', health=70, attack=65, defense=65, stars=3, types=[normal], speed=90, specialAttack=55, specialDefense=55, habitatId=2}
+Pokemon{name='bulbasaur', health=45, attack=49, defense=49, stars=2, types=[grass, poison], speed=45, specialAttack=65, specialDefense=65, habitatId=3}
+Pokemon{name='rattata', health=30, attack=56, defense=35, stars=2, types=[normal], speed=72, specialAttack=25, specialDefense=35, habitatId=3}
+Pokemon{name='ekans', health=35, attack=60, defense=44, stars=2, types=[poison], speed=55, specialAttack=40, specialDefense=54, habitatId=3}
+Pokemon{name='vulpix', health=38, attack=41, defense=40, stars=2, types=[fire], speed=65, specialAttack=50, specialDefense=65, habitatId=3}
+Pokemon{name='oddish', health=45, attack=50, defense=55, stars=2, types=[grass, poison], speed=30, specialAttack=75, specialDefense=65, habitatId=3}
+Pokemon{name='growlithe', health=55, attack=70, defense=45, stars=2, types=[fire], speed=60, specialAttack=70, specialDefense=50, habitatId=3}
+Pokemon{name='venusaur', health=80, attack=82, defense=83, stars=4, types=[grass, poison], speed=80, specialAttack=100, specialDefense=100, habitatId=3}
+Pokemon{name='raticate', health=55, attack=81, defense=60, stars=3, types=[normal], speed=97, specialAttack=50, specialDefense=70, habitatId=3}
+Pokemon{name='arbok', health=60, attack=95, defense=69, stars=3, types=[poison], speed=80, specialAttack=65, specialDefense=79, habitatId=3}
+Pokemon{name='nidorina', health=70, attack=62, defense=67, stars=3, types=[poison], speed=56, specialAttack=55, specialDefense=55, habitatId=3}
+Pokemon{name='nidoqueen', health=90, attack=92, defense=87, stars=4, types=[poison, ground], speed=76, specialAttack=75, specialDefense=85, habitatId=3}
+Pokemon{name='nidorino', health=61, attack=72, defense=57, stars=3, types=[poison], speed=65, specialAttack=55, specialDefense=55, habitatId=3}
+Pokemon{name='nidoking', health=81, attack=102, defense=77, stars=4, types=[poison, ground], speed=85, specialAttack=85, specialDefense=75, habitatId=3}
+Pokemon{name='ninetales', health=73, attack=76, defense=75, stars=4, types=[fire], speed=100, specialAttack=81, specialDefense=100, habitatId=3}
+Pokemon{name='jigglypuff', health=115, attack=45, defense=20, stars=2, types=[normal, fairy], speed=20, specialAttack=45, specialDefense=25, habitatId=3}
+Pokemon{name='wigglytuff', health=140, attack=70, defense=45, stars=3, types=[normal, fairy], speed=45, specialAttack=85, specialDefense=50, habitatId=3}
+Pokemon{name='gloom', health=60, attack=65, defense=70, stars=3, types=[grass, poison], speed=40, specialAttack=85, specialDefense=75, habitatId=3}
+Pokemon{name='vileplume', health=75, attack=80, defense=85, stars=3, types=[grass, poison], speed=50, specialAttack=110, specialDefense=90, habitatId=3}
+Pokemon{name='arcanine', health=90, attack=110, defense=80, stars=4, types=[fire], speed=95, specialAttack=100, specialDefense=80, habitatId=3}
+Pokemon{name='ponyta', health=50, attack=85, defense=55, stars=3, types=[fire], speed=90, specialAttack=65, specialDefense=65, habitatId=3}
+Pokemon{name='farfetchd', health=52, attack=90, defense=55, stars=3, types=[normal, flying], speed=60, specialAttack=58, specialDefense=62, habitatId=3}
+Pokemon{name='doduo', health=35, attack=85, defense=45, stars=2, types=[normal, flying], speed=75, specialAttack=35, specialDefense=35, habitatId=3}
+Pokemon{name='drowzee', health=60, attack=48, defense=45, stars=2, types=[psychic], speed=42, specialAttack=43, specialDefense=90, habitatId=3}
+Pokemon{name='lickitung', health=90, attack=55, defense=75, stars=3, types=[normal], speed=30, specialAttack=60, specialDefense=75, habitatId=3}
+Pokemon{name='tangela', health=65, attack=55, defense=115, stars=3, types=[grass], speed=60, specialAttack=100, specialDefense=40, habitatId=3}
+Pokemon{name='kangaskhan', health=105, attack=95, defense=80, stars=3, types=[normal], speed=90, specialAttack=40, specialDefense=80, habitatId=3}
+Pokemon{name='scyther', health=70, attack=110, defense=80, stars=3, types=[bug, flying], speed=105, specialAttack=55, specialDefense=80, habitatId=3}
+Pokemon{name='tauros', health=75, attack=100, defense=95, stars=3, types=[normal], speed=110, specialAttack=40, specialDefense=70, habitatId=3}
+Pokemon{name='rapidash', health=65, attack=100, defense=70, stars=3, types=[fire], speed=105, specialAttack=80, specialDefense=80, habitatId=3}
+Pokemon{name='dodrio', health=60, attack=110, defense=70, stars=3, types=[normal, flying], speed=110, specialAttack=60, specialDefense=60, habitatId=3}
+Pokemon{name='hypno', health=85, attack=73, defense=70, stars=3, types=[psychic], speed=67, specialAttack=73, specialDefense=115, habitatId=3}
+Pokemon{name='electabuzz', health=65, attack=83, defense=57, stars=3, types=[electric], speed=105, specialAttack=95, specialDefense=85, habitatId=3}
+Pokemon{name='chikorita', health=45, attack=49, defense=65, stars=2, types=[grass], speed=45, specialAttack=49, specialDefense=65, habitatId=3}
+Pokemon{name='cyndaquil', health=39, attack=52, defense=43, stars=2, types=[fire], speed=65, specialAttack=60, specialDefense=50, habitatId=3}
+Pokemon{name='sentret', health=35, attack=46, defense=34, stars=1, types=[normal], speed=20, specialAttack=35, specialDefense=45, habitatId=3}
+Pokemon{name='igglybuff', health=90, attack=30, defense=15, stars=1, types=[normal, fairy], speed=15, specialAttack=40, specialDefense=20, habitatId=3}
+Pokemon{name='mareep', health=55, attack=40, defense=40, stars=2, types=[electric], speed=35, specialAttack=65, specialDefense=45, habitatId=3}
+Pokemon{name='hoppip', health=35, attack=35, defense=40, stars=1, types=[grass, flying], speed=50, specialAttack=35, specialDefense=55, habitatId=3}
+Pokemon{name='sunkern', health=30, attack=30, defense=30, stars=1, types=[grass], speed=30, specialAttack=30, specialDefense=30, habitatId=3}
+Pokemon{name='girafarig', health=70, attack=80, defense=65, stars=3, types=[normal, psychic], speed=85, specialAttack=90, specialDefense=65, habitatId=3}
+Pokemon{name='meganium', health=80, attack=82, defense=100, stars=4, types=[grass], speed=80, specialAttack=83, specialDefense=100, habitatId=3}
+Pokemon{name='quilava', health=58, attack=64, defense=58, stars=3, types=[fire], speed=80, specialAttack=80, specialDefense=65, habitatId=3}
+Pokemon{name='typhlosion', health=78, attack=84, defense=78, stars=4, types=[fire], speed=100, specialAttack=109, specialDefense=85, habitatId=3}
+Pokemon{name='furret', health=85, attack=76, defense=64, stars=3, types=[normal], speed=90, specialAttack=45, specialDefense=55, habitatId=3}
+Pokemon{name='flaaffy', health=70, attack=55, defense=55, stars=3, types=[electric], speed=45, specialAttack=80, specialDefense=60, habitatId=3}
+Pokemon{name='ampharos', health=90, attack=75, defense=85, stars=4, types=[electric], speed=55, specialAttack=115, specialDefense=90, habitatId=3}
+Pokemon{name='bellossom', health=75, attack=80, defense=95, stars=3, types=[grass], speed=50, specialAttack=90, specialDefense=100, habitatId=3}
+Pokemon{name='skiploom', health=55, attack=45, defense=50, stars=2, types=[grass, flying], speed=80, specialAttack=45, specialDefense=65, habitatId=3}
+Pokemon{name='jumpluff', health=75, attack=55, defense=70, stars=3, types=[grass, flying], speed=110, specialAttack=55, specialDefense=95, habitatId=3}
+Pokemon{name='sunflora', health=75, attack=75, defense=55, stars=3, types=[grass], speed=30, specialAttack=105, specialDefense=85, habitatId=3}
+Pokemon{name='scizor', health=70, attack=130, defense=100, stars=3, types=[bug, steel], speed=65, specialAttack=55, specialDefense=80, habitatId=3}
+Pokemon{name='elekid', health=45, attack=63, defense=37, stars=3, types=[electric], speed=95, specialAttack=65, specialDefense=55, habitatId=3}
+Pokemon{name='miltank', health=95, attack=80, defense=105, stars=3, types=[normal], speed=100, specialAttack=40, specialDefense=70, habitatId=3}
+Pokemon{name='raikou', health=90, attack=85, defense=75, stars=5, types=[electric], speed=115, specialAttack=115, specialDefense=100, habitatId=3}
+Pokemon{name='entei', health=115, attack=115, defense=85, stars=5, types=[fire], speed=100, specialAttack=90, specialDefense=75, habitatId=3}
+Pokemon{name='suicune', health=100, attack=75, defense=115, stars=5, types=[water], speed=85, specialAttack=90, specialDefense=115, habitatId=3}
+Pokemon{name='torchic', health=45, attack=60, defense=40, stars=2, types=[fire], speed=45, specialAttack=70, specialDefense=50, habitatId=3}
+Pokemon{name='poochyena', health=35, attack=55, defense=35, stars=1, types=[dark], speed=35, specialAttack=30, specialDefense=30, habitatId=3}
+Pokemon{name='zigzagoon', health=38, attack=30, defense=41, stars=1, types=[normal], speed=60, specialAttack=30, specialDefense=41, habitatId=3}
+Pokemon{name='taillow', health=40, attack=55, defense=30, stars=2, types=[normal, flying], speed=85, specialAttack=30, specialDefense=30, habitatId=3}
+Pokemon{name='combusken', health=60, attack=85, defense=60, stars=3, types=[fire, fighting], speed=55, specialAttack=85, specialDefense=60, habitatId=3}
+Pokemon{name='blaziken', health=80, attack=120, defense=70, stars=4, types=[fire, fighting], speed=80, specialAttack=110, specialDefense=70, habitatId=3}
+Pokemon{name='mightyena', health=70, attack=90, defense=70, stars=3, types=[dark], speed=70, specialAttack=60, specialDefense=60, habitatId=3}
+Pokemon{name='linoone', health=78, attack=70, defense=61, stars=3, types=[normal], speed=100, specialAttack=50, specialDefense=61, habitatId=3}
+Pokemon{name='swellow', health=60, attack=85, defense=60, stars=3, types=[normal, flying], speed=125, specialAttack=75, specialDefense=50, habitatId=3}
+Pokemon{name='electrike', health=40, attack=45, defense=40, stars=2, types=[electric], speed=65, specialAttack=65, specialDefense=40, habitatId=3}
+Pokemon{name='plusle', health=60, attack=50, defense=40, stars=3, types=[electric], speed=95, specialAttack=85, specialDefense=75, habitatId=3}
+Pokemon{name='minun', health=60, attack=40, defense=50, stars=3, types=[electric], speed=95, specialAttack=75, specialDefense=85, habitatId=3}
+Pokemon{name='gulpin', health=70, attack=43, defense=53, stars=2, types=[poison], speed=40, specialAttack=43, specialDefense=53, habitatId=3}
+Pokemon{name='zangoose', health=73, attack=115, defense=60, stars=3, types=[normal], speed=90, specialAttack=60, specialDefense=60, habitatId=3}
+Pokemon{name='seviper', health=73, attack=100, defense=60, stars=3, types=[poison], speed=65, specialAttack=100, specialDefense=60, habitatId=3}
+Pokemon{name='castform', health=70, attack=70, defense=70, stars=3, types=[normal], speed=70, specialAttack=70, specialDefense=70, habitatId=3}
+Pokemon{name='manectric', health=70, attack=75, defense=60, stars=3, types=[electric], speed=105, specialAttack=105, specialDefense=60, habitatId=3}
+Pokemon{name='roselia', health=50, attack=60, defense=45, stars=3, types=[grass, poison], speed=65, specialAttack=100, specialDefense=80, habitatId=3}
+Pokemon{name='swalot', health=100, attack=73, defense=83, stars=3, types=[poison], speed=55, specialAttack=73, specialDefense=83, habitatId=3}
+Pokemon{name='chimecho', health=75, attack=50, defense=80, stars=3, types=[psychic], speed=65, specialAttack=95, specialDefense=90, habitatId=3}
+Pokemon{name='ivysaur', health=60, attack=62, defense=63, stars=3, types=[grass, poison], speed=60, specialAttack=80, specialDefense=80, habitatId=3}
+Pokemon{name='bayleef', health=60, attack=62, defense=80, stars=3, types=[grass], speed=60, specialAttack=63, specialDefense=80, habitatId=3}
+Pokemon{name='charmander', health=39, attack=52, defense=43, stars=2, types=[fire], speed=65, specialAttack=60, specialDefense=50, habitatId=4}
+Pokemon{name='mankey', health=40, attack=80, defense=35, stars=2, types=[fighting], speed=70, specialAttack=35, specialDefense=45, habitatId=4}
+Pokemon{name='machop', health=70, attack=80, defense=50, stars=2, types=[fighting], speed=35, specialAttack=35, specialDefense=35, habitatId=4}
+Pokemon{name='geodude', health=40, attack=80, defense=100, stars=2, types=[rock, ground], speed=20, specialAttack=30, specialDefense=30, habitatId=4}
+Pokemon{name='charmeleon', health=58, attack=64, defense=58, stars=3, types=[fire], speed=80, specialAttack=80, specialDefense=65, habitatId=4}
+Pokemon{name='charizard', health=78, attack=84, defense=78, stars=4, types=[fire, flying], speed=100, specialAttack=109, specialDefense=85, habitatId=4}
+Pokemon{name='clefairy', health=70, attack=45, defense=48, stars=2, types=[normal, fairy], speed=35, specialAttack=60, specialDefense=65, habitatId=4}
+Pokemon{name='clefable', health=95, attack=70, defense=73, stars=3, types=[normal, fairy], speed=60, specialAttack=95, specialDefense=90, habitatId=4}
+Pokemon{name='primeape', health=65, attack=105, defense=60, stars=3, types=[fighting], speed=95, specialAttack=60, specialDefense=70, habitatId=4}
+Pokemon{name='machoke', health=80, attack=100, defense=70, stars=3, types=[fighting], speed=45, specialAttack=50, specialDefense=60, habitatId=4}
+Pokemon{name='machamp', health=90, attack=130, defense=80, stars=4, types=[fighting], speed=55, specialAttack=65, specialDefense=85, habitatId=4}
+Pokemon{name='graveler', health=55, attack=95, defense=115, stars=3, types=[rock, ground], speed=35, specialAttack=45, specialDefense=45, habitatId=4}
+Pokemon{name='cubone', health=50, attack=50, defense=95, stars=2, types=[ground], speed=35, specialAttack=40, specialDefense=50, habitatId=4}
+Pokemon{name='aerodactyl', health=80, attack=105, defense=65, stars=4, types=[rock, flying], speed=130, specialAttack=60, specialDefense=75, habitatId=4}
+Pokemon{name='marowak', health=60, attack=80, defense=110, stars=3, types=[ground], speed=45, specialAttack=50, specialDefense=80, habitatId=4}
+Pokemon{name='magmar', health=65, attack=95, defense=57, stars=3, types=[fire], speed=93, specialAttack=100, specialDefense=85, habitatId=4}
+Pokemon{name='snorlax', health=160, attack=110, defense=65, stars=4, types=[normal], speed=30, specialAttack=65, specialDefense=110, habitatId=4}
+Pokemon{name='cleffa', health=50, attack=25, defense=28, stars=1, types=[normal, fairy], speed=15, specialAttack=45, specialDefense=55, habitatId=4}
+Pokemon{name='gligar', health=65, attack=75, defense=105, stars=3, types=[ground, flying], speed=85, specialAttack=35, specialDefense=65, habitatId=4}
+Pokemon{name='shuckle', health=20, attack=10, defense=230, stars=4, types=[bug, rock], speed=5, specialAttack=10, specialDefense=230, habitatId=4}
+Pokemon{name='teddiursa', health=60, attack=80, defense=50, stars=2, types=[normal], speed=40, specialAttack=50, specialDefense=50, habitatId=4}
+Pokemon{name='slugma', health=40, attack=40, defense=40, stars=1, types=[fire], speed=20, specialAttack=70, specialDefense=40, habitatId=4}
+Pokemon{name='delibird', health=45, attack=55, defense=45, stars=2, types=[ice, flying], speed=75, specialAttack=65, specialDefense=45, habitatId=4}
+Pokemon{name='ursaring', health=90, attack=130, defense=75, stars=3, types=[normal], speed=55, specialAttack=75, specialDefense=75, habitatId=4}
+Pokemon{name='magcargo', health=60, attack=50, defense=120, stars=3, types=[fire, rock], speed=30, specialAttack=90, specialDefense=80, habitatId=4}
+Pokemon{name='magby', health=45, attack=75, defense=37, stars=3, types=[fire], speed=83, specialAttack=70, specialDefense=55, habitatId=4}
+Pokemon{name='larvitar', health=50, attack=64, defense=50, stars=2, types=[rock, ground], speed=41, specialAttack=45, specialDefense=50, habitatId=4}
+Pokemon{name='makuhita', health=72, attack=60, defense=30, stars=1, types=[fighting], speed=25, specialAttack=20, specialDefense=30, habitatId=4}
+Pokemon{name='pupitar', health=70, attack=84, defense=70, stars=3, types=[rock, ground], speed=51, specialAttack=65, specialDefense=70, habitatId=4}
+Pokemon{name='tyranitar', health=100, attack=134, defense=110, stars=5, types=[rock, dark], speed=61, specialAttack=95, specialDefense=100, habitatId=4}
+Pokemon{name='hariyama', health=144, attack=120, defense=60, stars=3, types=[fighting], speed=50, specialAttack=40, specialDefense=60, habitatId=4}
+Pokemon{name='aron', health=50, attack=70, defense=100, stars=2, types=[steel, rock], speed=30, specialAttack=40, specialDefense=40, habitatId=4}
+Pokemon{name='meditite', health=30, attack=40, defense=55, stars=2, types=[fighting, psychic], speed=60, specialAttack=40, specialDefense=55, habitatId=4}
+Pokemon{name='numel', health=60, attack=60, defense=40, stars=2, types=[fire, ground], speed=35, specialAttack=65, specialDefense=45, habitatId=4}
+Pokemon{name='torkoal', health=70, attack=85, defense=140, stars=3, types=[fire], speed=20, specialAttack=85, specialDefense=70, habitatId=4}
+Pokemon{name='spoink', health=60, attack=25, defense=35, stars=2, types=[psychic], speed=60, specialAttack=70, specialDefense=80, habitatId=4}
+Pokemon{name='spinda', health=60, attack=60, defense=60, stars=3, types=[normal], speed=60, specialAttack=60, specialDefense=60, habitatId=4}
+Pokemon{name='absol', health=65, attack=130, defense=60, stars=3, types=[dark], speed=75, specialAttack=75, specialDefense=60, habitatId=4}
+Pokemon{name='lairon', health=60, attack=90, defense=140, stars=3, types=[steel, rock], speed=40, specialAttack=50, specialDefense=50, habitatId=4}
+Pokemon{name='aggron', health=70, attack=110, defense=180, stars=4, types=[steel, rock], speed=50, specialAttack=60, specialDefense=60, habitatId=4}
+Pokemon{name='medicham', health=60, attack=60, defense=75, stars=3, types=[fighting, psychic], speed=80, specialAttack=60, specialDefense=75, habitatId=4}
+Pokemon{name='camerupt', health=70, attack=100, defense=70, stars=3, types=[fire, ground], speed=40, specialAttack=105, specialDefense=75, habitatId=4}
+Pokemon{name='grumpig', health=80, attack=45, defense=65, stars=3, types=[psychic], speed=80, specialAttack=90, specialDefense=110, habitatId=4}
+Pokemon{name='jirachi', health=100, attack=100, defense=100, stars=5, types=[steel, psychic], speed=100, specialAttack=100, specialDefense=100, habitatId=4}
+Pokemon{name='golem', health=80, attack=120, defense=130, stars=3, types=[rock, ground], speed=45, specialAttack=55, specialDefense=65, habitatId=4}
+Pokemon{name='articuno', health=90, attack=85, defense=100, stars=5, types=[ice, flying], speed=85, specialAttack=95, specialDefense=125, habitatId=5}
+Pokemon{name='zapdos', health=90, attack=90, defense=85, stars=5, types=[electric, flying], speed=100, specialAttack=125, specialDefense=90, habitatId=5}
+Pokemon{name='moltres', health=90, attack=100, defense=90, stars=5, types=[fire, flying], speed=90, specialAttack=125, specialDefense=85, habitatId=5}
+Pokemon{name='mewtwo', health=106, attack=110, defense=90, stars=5, types=[psychic], speed=130, specialAttack=154, specialDefense=90, habitatId=5}
+Pokemon{name='mew', health=100, attack=100, defense=100, stars=5, types=[psychic], speed=100, specialAttack=100, specialDefense=100, habitatId=5}
+Pokemon{name='unown', health=48, attack=72, defense=48, stars=2, types=[psychic], speed=48, specialAttack=72, specialDefense=48, habitatId=5}
+Pokemon{name='lugia', health=106, attack=90, defense=130, stars=5, types=[psychic, flying], speed=110, specialAttack=90, specialDefense=154, habitatId=5}
+Pokemon{name='rayquaza', health=105, attack=150, defense=90, stars=5, types=[dragon, flying], speed=95, specialAttack=150, specialDefense=90, habitatId=5}
+Pokemon{name='deoxys', health=50, attack=150, defense=50, stars=5, types=[psychic], speed=150, specialAttack=150, specialDefense=50, habitatId=5}
+Pokemon{name='spearow', health=40, attack=60, defense=30, stars=2, types=[normal, flying], speed=70, specialAttack=31, specialDefense=31, habitatId=6}
+Pokemon{name='sandshrew', health=50, attack=75, defense=85, stars=2, types=[ground], speed=40, specialAttack=20, specialDefense=30, habitatId=6}
+Pokemon{name='fearow', health=65, attack=90, defense=65, stars=3, types=[normal, flying], speed=100, specialAttack=61, specialDefense=61, habitatId=6}
+Pokemon{name='sandslash', health=75, attack=100, defense=110, stars=3, types=[ground], speed=65, specialAttack=45, specialDefense=55, habitatId=6}
+Pokemon{name='magnemite', health=25, attack=35, defense=70, stars=2, types=[electric, steel], speed=45, specialAttack=95, specialDefense=55, habitatId=6}
+Pokemon{name='rhyhorn', health=80, attack=85, defense=95, stars=2, types=[ground, rock], speed=25, specialAttack=30, specialDefense=30, habitatId=6}
+Pokemon{name='magneton', health=50, attack=60, defense=95, stars=3, types=[electric, steel], speed=70, specialAttack=120, specialDefense=70, habitatId=6}
+Pokemon{name='rhydon', health=105, attack=130, defense=120, stars=3, types=[ground, rock], speed=40, specialAttack=45, specialDefense=45, habitatId=6}
+Pokemon{name='skarmory', health=65, attack=80, defense=140, stars=3, types=[steel, flying], speed=70, specialAttack=40, specialDefense=70, habitatId=6}
+Pokemon{name='houndour', health=45, attack=60, defense=30, stars=2, types=[dark, fire], speed=65, specialAttack=80, specialDefense=50, habitatId=6}
+Pokemon{name='phanpy', health=90, attack=60, defense=60, stars=2, types=[ground], speed=40, specialAttack=40, specialDefense=40, habitatId=6}
+Pokemon{name='houndoom', health=75, attack=90, defense=50, stars=3, types=[dark, fire], speed=95, specialAttack=110, specialDefense=80, habitatId=6}
+Pokemon{name='donphan', health=90, attack=120, defense=120, stars=3, types=[ground], speed=50, specialAttack=60, specialDefense=60, habitatId=6}
+Pokemon{name='trapinch', health=45, attack=100, defense=45, stars=2, types=[ground], speed=10, specialAttack=45, specialDefense=45, habitatId=6}
+Pokemon{name='cacnea', health=50, attack=85, defense=40, stars=2, types=[grass], speed=35, specialAttack=85, specialDefense=40, habitatId=6}
+Pokemon{name='baltoy', health=40, attack=40, defense=55, stars=2, types=[ground, psychic], speed=55, specialAttack=40, specialDefense=70, habitatId=6}
+Pokemon{name='bagon', health=45, attack=75, defense=60, stars=2, types=[dragon], speed=50, specialAttack=40, specialDefense=30, habitatId=6}
+Pokemon{name='beldum', health=40, attack=55, defense=80, stars=2, types=[steel, psychic], speed=30, specialAttack=35, specialDefense=60, habitatId=6}
+Pokemon{name='vibrava', health=50, attack=70, defense=50, stars=2, types=[ground, dragon], speed=70, specialAttack=50, specialDefense=50, habitatId=6}
+Pokemon{name='flygon', health=80, attack=100, defense=80, stars=4, types=[ground, dragon], speed=100, specialAttack=80, specialDefense=80, habitatId=6}
+Pokemon{name='cacturne', health=70, attack=115, defense=60, stars=3, types=[grass, dark], speed=55, specialAttack=115, specialDefense=60, habitatId=6}
+Pokemon{name='claydol', health=60, attack=70, defense=105, stars=3, types=[ground, psychic], speed=75, specialAttack=70, specialDefense=120, habitatId=6}
+Pokemon{name='shelgon', health=65, attack=95, defense=100, stars=3, types=[dragon], speed=50, specialAttack=60, specialDefense=50, habitatId=6}
+Pokemon{name='salamence', health=95, attack=135, defense=80, stars=5, types=[dragon, flying], speed=100, specialAttack=110, specialDefense=80, habitatId=6}
+Pokemon{name='metang', health=60, attack=75, defense=100, stars=3, types=[steel, psychic], speed=50, specialAttack=55, specialDefense=80, habitatId=6}
+Pokemon{name='groudon', health=100, attack=150, defense=140, stars=5, types=[ground], speed=90, specialAttack=100, specialDefense=90, habitatId=6}
+Pokemon{name='metagross', health=80, attack=135, defense=130, stars=5, types=[steel, psychic], speed=70, specialAttack=95, specialDefense=90, habitatId=6}
+Pokemon{name='tentacool', health=40, attack=40, defense=35, stars=2, types=[water, poison], speed=70, specialAttack=50, specialDefense=100, habitatId=7}
+Pokemon{name='tentacruel', health=80, attack=70, defense=65, stars=4, types=[water, poison], speed=100, specialAttack=80, specialDefense=120, habitatId=7}
+Pokemon{name='seel', health=65, attack=45, defense=55, stars=2, types=[water], speed=45, specialAttack=45, specialDefense=70, habitatId=7}
+Pokemon{name='shellder', health=30, attack=65, defense=100, stars=2, types=[water], speed=40, specialAttack=45, specialDefense=25, habitatId=7}
+Pokemon{name='horsea', health=30, attack=40, defense=70, stars=2, types=[water], speed=60, specialAttack=70, specialDefense=25, habitatId=7}
+Pokemon{name='staryu', health=30, attack=45, defense=55, stars=2, types=[water], speed=85, specialAttack=70, specialDefense=55, habitatId=7}
+Pokemon{name='lapras', health=130, attack=85, defense=80, stars=4, types=[water, ice], speed=60, specialAttack=85, specialDefense=95, habitatId=7}
+Pokemon{name='omanyte', health=35, attack=40, defense=100, stars=3, types=[rock, water], speed=35, specialAttack=90, specialDefense=55, habitatId=7}
+Pokemon{name='kabuto', health=30, attack=80, defense=90, stars=3, types=[rock, water], speed=55, specialAttack=55, specialDefense=45, habitatId=7}
+Pokemon{name='dewgong', health=90, attack=70, defense=80, stars=3, types=[water, ice], speed=70, specialAttack=70, specialDefense=95, habitatId=7}
+Pokemon{name='cloyster', health=50, attack=95, defense=180, stars=4, types=[water, ice], speed=70, specialAttack=85, specialDefense=45, habitatId=7}
+Pokemon{name='seadra', health=55, attack=65, defense=95, stars=3, types=[water], speed=85, specialAttack=95, specialDefense=45, habitatId=7}
+Pokemon{name='starmie', health=60, attack=75, defense=85, stars=4, types=[water, psychic], speed=115, specialAttack=100, specialDefense=85, habitatId=7}
+Pokemon{name='omastar', health=70, attack=60, defense=125, stars=3, types=[rock, water], speed=55, specialAttack=115, specialDefense=70, habitatId=7}
+Pokemon{name='kabutops', health=60, attack=115, defense=105, stars=3, types=[rock, water], speed=80, specialAttack=65, specialDefense=70, habitatId=7}
+Pokemon{name='chinchou', health=75, attack=38, defense=38, stars=2, types=[water, electric], speed=67, specialAttack=56, specialDefense=56, habitatId=7}
+Pokemon{name='qwilfish', health=65, attack=95, defense=85, stars=3, types=[water, poison], speed=85, specialAttack=55, specialDefense=55, habitatId=7}
+Pokemon{name='corsola', health=65, attack=55, defense=95, stars=3, types=[water, rock], speed=35, specialAttack=65, specialDefense=95, habitatId=7}
+Pokemon{name='remoraid', health=35, attack=65, defense=35, stars=2, types=[water], speed=65, specialAttack=65, specialDefense=35, habitatId=7}
+Pokemon{name='lanturn', health=125, attack=58, defense=58, stars=3, types=[water, electric], speed=67, specialAttack=76, specialDefense=76, habitatId=7}
+Pokemon{name='octillery', health=75, attack=105, defense=75, stars=3, types=[water], speed=45, specialAttack=105, specialDefense=75, habitatId=7}
+Pokemon{name='wingull', health=40, attack=30, defense=30, stars=2, types=[water, flying], speed=85, specialAttack=55, specialDefense=30, habitatId=7}
+Pokemon{name='kingdra', health=75, attack=95, defense=95, stars=4, types=[water, dragon], speed=85, specialAttack=95, specialDefense=95, habitatId=7}
+Pokemon{name='pelipper', health=60, attack=50, defense=100, stars=3, types=[water, flying], speed=65, specialAttack=95, specialDefense=70, habitatId=7}
+Pokemon{name='carvanha', health=45, attack=90, defense=20, stars=2, types=[water, dark], speed=65, specialAttack=65, specialDefense=20, habitatId=7}
+Pokemon{name='wailmer', health=130, attack=70, defense=35, stars=3, types=[water], speed=60, specialAttack=70, specialDefense=35, habitatId=7}
+Pokemon{name='lileep', health=66, attack=41, defense=77, stars=3, types=[rock, grass], speed=23, specialAttack=61, specialDefense=87, habitatId=7}
+Pokemon{name='spheal', health=70, attack=40, defense=50, stars=2, types=[ice, water], speed=25, specialAttack=55, specialDefense=50, habitatId=7}
+Pokemon{name='clamperl', health=35, attack=64, defense=85, stars=2, types=[water], speed=32, specialAttack=74, specialDefense=55, habitatId=7}
+Pokemon{name='relicanth', health=100, attack=90, defense=130, stars=3, types=[water, rock], speed=55, specialAttack=45, specialDefense=65, habitatId=7}
+Pokemon{name='luvdisc', health=43, attack=30, defense=55, stars=2, types=[water], speed=97, specialAttack=40, specialDefense=65, habitatId=7}
+Pokemon{name='sharpedo', health=70, attack=120, defense=40, stars=3, types=[water, dark], speed=95, specialAttack=95, specialDefense=40, habitatId=7}
+Pokemon{name='wailord', health=170, attack=90, defense=45, stars=3, types=[water], speed=60, specialAttack=90, specialDefense=45, habitatId=7}
+Pokemon{name='cradily', health=86, attack=81, defense=97, stars=3, types=[rock, grass], speed=43, specialAttack=81, specialDefense=107, habitatId=7}
+Pokemon{name='sealeo', health=90, attack=60, defense=70, stars=3, types=[ice, water], speed=45, specialAttack=75, specialDefense=70, habitatId=7}
+Pokemon{name='walrein', health=110, attack=80, defense=90, stars=4, types=[ice, water], speed=65, specialAttack=95, specialDefense=90, habitatId=7}
+Pokemon{name='huntail', health=55, attack=104, defense=105, stars=3, types=[water], speed=52, specialAttack=94, specialDefense=75, habitatId=7}
+Pokemon{name='gorebyss', health=55, attack=84, defense=105, stars=3, types=[water], speed=52, specialAttack=114, specialDefense=75, habitatId=7}
+Pokemon{name='kyogre', health=100, attack=100, defense=90, stars=5, types=[water], speed=90, specialAttack=150, specialDefense=140, habitatId=7}
+Pokemon{name='mantine', health=85, attack=40, defense=70, stars=3, types=[water, flying], speed=70, specialAttack=80, specialDefense=140, habitatId=7}
+Pokemon{name='meowth', health=40, attack=45, defense=35, stars=2, types=[normal], speed=90, specialAttack=40, specialDefense=40, habitatId=8}
+Pokemon{name='abra', health=25, attack=20, defense=15, stars=2, types=[psychic], speed=90, specialAttack=105, specialDefense=55, habitatId=8}
+Pokemon{name='persian', health=65, attack=70, defense=60, stars=3, types=[normal], speed=115, specialAttack=65, specialDefense=65, habitatId=8}
+Pokemon{name='kadabra', health=40, attack=35, defense=30, stars=3, types=[psychic], speed=105, specialAttack=120, specialDefense=70, habitatId=8}
+Pokemon{name='alakazam', health=55, attack=50, defense=45, stars=3, types=[psychic], speed=120, specialAttack=135, specialDefense=95, habitatId=8}
+Pokemon{name='grimer', health=80, attack=80, defense=50, stars=2, types=[poison], speed=25, specialAttack=40, specialDefense=50, habitatId=8}
+Pokemon{name='voltorb', health=40, attack=30, defense=50, stars=2, types=[electric], speed=100, specialAttack=55, specialDefense=55, habitatId=8}
+Pokemon{name='koffing', health=40, attack=65, defense=95, stars=2, types=[poison], speed=35, specialAttack=60, specialDefense=45, habitatId=8}
+Pokemon{name='ditto', health=48, attack=48, defense=48, stars=2, types=[normal], speed=48, specialAttack=48, specialDefense=48, habitatId=8}
+Pokemon{name='eevee', health=55, attack=55, defense=50, stars=2, types=[normal], speed=55, specialAttack=45, specialDefense=65, habitatId=8}
+Pokemon{name='porygon', health=65, attack=60, defense=70, stars=3, types=[normal], speed=40, specialAttack=85, specialDefense=75, habitatId=8}
+Pokemon{name='muk', health=105, attack=105, defense=75, stars=3, types=[poison], speed=50, specialAttack=65, specialDefense=100, habitatId=8}
+Pokemon{name='electrode', health=60, attack=50, defense=70, stars=3, types=[electric], speed=150, specialAttack=80, specialDefense=80, habitatId=8}
+Pokemon{name='hitmonlee', health=50, attack=120, defense=53, stars=3, types=[fighting], speed=87, specialAttack=35, specialDefense=110, habitatId=8}
+Pokemon{name='hitmonchan', health=50, attack=105, defense=79, stars=3, types=[fighting], speed=76, specialAttack=35, specialDefense=110, habitatId=8}
+Pokemon{name='weezing', health=65, attack=90, defense=120, stars=3, types=[poison], speed=60, specialAttack=85, specialDefense=70, habitatId=8}
+Pokemon{name='chansey', health=250, attack=5, defense=5, stars=3, types=[normal], speed=50, specialAttack=35, specialDefense=105, habitatId=8}
+Pokemon{name='jynx', health=65, attack=50, defense=35, stars=3, types=[ice, psychic], speed=95, specialAttack=115, specialDefense=95, habitatId=8}
+Pokemon{name='vaporeon', health=130, attack=65, defense=60, stars=4, types=[water], speed=65, specialAttack=110, specialDefense=95, habitatId=8}
+Pokemon{name='jolteon', health=65, attack=65, defense=60, stars=4, types=[electric], speed=130, specialAttack=110, specialDefense=95, habitatId=8}
+Pokemon{name='flareon', health=65, attack=130, defense=60, stars=4, types=[fire], speed=65, specialAttack=95, specialDefense=110, habitatId=8}
+Pokemon{name='snubbull', health=60, attack=80, defense=50, stars=2, types=[normal, fairy], speed=30, specialAttack=40, specialDefense=40, habitatId=8}
+Pokemon{name='espeon', health=65, attack=65, defense=60, stars=4, types=[psychic], speed=110, specialAttack=130, specialDefense=95, habitatId=8}
+Pokemon{name='umbreon', health=95, attack=65, defense=110, stars=4, types=[dark], speed=65, specialAttack=60, specialDefense=130, habitatId=8}
+Pokemon{name='granbull', health=90, attack=120, defense=75, stars=3, types=[normal, fairy], speed=45, specialAttack=60, specialDefense=60, habitatId=8}
+Pokemon{name='smeargle', health=55, attack=20, defense=35, stars=1, types=[normal], speed=75, specialAttack=20, specialDefense=45, habitatId=8}
+Pokemon{name='tyrogue', health=35, attack=35, defense=35, stars=1, types=[fighting], speed=35, specialAttack=35, specialDefense=35, habitatId=8}
+Pokemon{name='smoochum', health=45, attack=30, defense=15, stars=2, types=[ice, psychic], speed=65, specialAttack=85, specialDefense=65, habitatId=8}
+Pokemon{name='ralts', health=28, attack=25, defense=25, stars=1, types=[psychic, fairy], speed=40, specialAttack=45, specialDefense=35, habitatId=8}
+Pokemon{name='porygon2', health=85, attack=80, defense=90, stars=4, types=[normal], speed=60, specialAttack=105, specialDefense=95, habitatId=8}
+Pokemon{name='hitmontop', health=50, attack=95, defense=95, stars=3, types=[fighting], speed=70, specialAttack=35, specialDefense=110, habitatId=8}
+Pokemon{name='blissey', health=255, attack=10, defense=10, stars=4, types=[normal], speed=55, specialAttack=75, specialDefense=135, habitatId=8}
+Pokemon{name='kirlia', health=38, attack=35, defense=35, stars=2, types=[psychic, fairy], speed=50, specialAttack=65, specialDefense=55, habitatId=8}
+Pokemon{name='gardevoir', health=68, attack=65, defense=65, stars=4, types=[psychic, fairy], speed=80, specialAttack=125, specialDefense=115, habitatId=8}
+Pokemon{name='shuppet', health=44, attack=75, defense=35, stars=2, types=[ghost], speed=45, specialAttack=63, specialDefense=33, habitatId=8}
+Pokemon{name='banette', health=64, attack=115, defense=65, stars=3, types=[ghost], speed=65, specialAttack=83, specialDefense=63, habitatId=8}
+Pokemon{name='squirtle', health=44, attack=48, defense=65, stars=2, types=[water], speed=43, specialAttack=50, specialDefense=64, habitatId=9}
+Pokemon{name='psyduck', health=50, attack=52, defense=48, stars=2, types=[water], speed=55, specialAttack=65, specialDefense=50, habitatId=9}
+Pokemon{name='poliwag', health=40, attack=50, defense=40, stars=2, types=[water], speed=90, specialAttack=40, specialDefense=40, habitatId=9}
+Pokemon{name='wartortle', health=59, attack=63, defense=80, stars=3, types=[water], speed=58, specialAttack=65, specialDefense=80, habitatId=9}
+Pokemon{name='blastoise', health=79, attack=83, defense=100, stars=4, types=[water], speed=78, specialAttack=85, specialDefense=105, habitatId=9}
+Pokemon{name='golduck', health=80, attack=82, defense=78, stars=3, types=[water], speed=85, specialAttack=95, specialDefense=80, habitatId=9}
+Pokemon{name='poliwhirl', health=65, attack=65, defense=65, stars=3, types=[water], speed=90, specialAttack=50, specialDefense=50, habitatId=9}
+Pokemon{name='poliwrath', health=90, attack=95, defense=95, stars=4, types=[water, fighting], speed=70, specialAttack=70, specialDefense=90, habitatId=9}
+Pokemon{name='slowpoke', health=90, attack=65, defense=65, stars=2, types=[water, psychic], speed=15, specialAttack=40, specialDefense=40, habitatId=9}
+Pokemon{name='krabby', health=30, attack=105, defense=90, stars=2, types=[water], speed=50, specialAttack=25, specialDefense=25, habitatId=9}
+Pokemon{name='goldeen', health=45, attack=67, defense=60, stars=2, types=[water], speed=63, specialAttack=35, specialDefense=50, habitatId=9}
+Pokemon{name='magikarp', health=20, attack=10, defense=55, stars=1, types=[water], speed=80, specialAttack=15, specialDefense=20, habitatId=9}
+Pokemon{name='dratini', health=41, attack=64, defense=45, stars=2, types=[dragon], speed=50, specialAttack=50, specialDefense=50, habitatId=9}
+Pokemon{name='slowbro', health=95, attack=75, defense=110, stars=3, types=[water, psychic], speed=30, specialAttack=100, specialDefense=80, habitatId=9}
+Pokemon{name='kingler', health=55, attack=130, defense=115, stars=3, types=[water], speed=75, specialAttack=50, specialDefense=50, habitatId=9}
+Pokemon{name='seaking', health=80, attack=92, defense=65, stars=3, types=[water], speed=68, specialAttack=65, specialDefense=80, habitatId=9}
+Pokemon{name='gyarados', health=95, attack=125, defense=79, stars=4, types=[water, flying], speed=81, specialAttack=60, specialDefense=100, habitatId=9}
+Pokemon{name='dragonair', health=61, attack=84, defense=65, stars=3, types=[dragon], speed=70, specialAttack=70, specialDefense=70, habitatId=9}
+Pokemon{name='dragonite', health=91, attack=134, defense=95, stars=5, types=[dragon, flying], speed=80, specialAttack=100, specialDefense=100, habitatId=9}
+Pokemon{name='totodile', health=50, attack=65, defense=64, stars=2, types=[water], speed=43, specialAttack=44, specialDefense=48, habitatId=9}
+Pokemon{name='wooper', health=55, attack=45, defense=45, stars=1, types=[water, ground], speed=15, specialAttack=25, specialDefense=25, habitatId=9}
+Pokemon{name='croconaw', health=65, attack=80, defense=80, stars=3, types=[water], speed=58, specialAttack=59, specialDefense=63, habitatId=9}
+Pokemon{name='feraligatr', health=85, attack=105, defense=100, stars=4, types=[water], speed=78, specialAttack=79, specialDefense=83, habitatId=9}
+Pokemon{name='marill', health=70, attack=20, defense=50, stars=1, types=[water, fairy], speed=40, specialAttack=20, specialDefense=50, habitatId=9}
+Pokemon{name='azumarill', health=100, attack=50, defense=80, stars=3, types=[water, fairy], speed=50, specialAttack=60, specialDefense=80, habitatId=9}
+Pokemon{name='politoed', health=90, attack=75, defense=75, stars=3, types=[water], speed=70, specialAttack=90, specialDefense=100, habitatId=9}
+Pokemon{name='quagsire', health=95, attack=85, defense=85, stars=3, types=[water, ground], speed=35, specialAttack=65, specialDefense=65, habitatId=9}
+Pokemon{name='slowking', health=95, attack=75, defense=80, stars=3, types=[water, psychic], speed=30, specialAttack=100, specialDefense=110, habitatId=9}
+Pokemon{name='mudkip', health=50, attack=70, defense=50, stars=2, types=[water], speed=40, specialAttack=50, specialDefense=50, habitatId=9}
+Pokemon{name='lotad', health=40, attack=30, defense=30, stars=1, types=[water, grass], speed=30, specialAttack=40, specialDefense=50, habitatId=9}
+Pokemon{name='surskit', health=40, attack=30, defense=32, stars=2, types=[bug, water], speed=65, specialAttack=50, specialDefense=52, habitatId=9}
+Pokemon{name='azurill', health=50, attack=20, defense=40, stars=1, types=[normal, fairy], speed=20, specialAttack=20, specialDefense=40, habitatId=9}
+Pokemon{name='marshtomp', health=70, attack=85, defense=70, stars=3, types=[water, ground], speed=50, specialAttack=60, specialDefense=70, habitatId=9}
+Pokemon{name='swampert', health=100, attack=110, defense=90, stars=4, types=[water, ground], speed=60, specialAttack=85, specialDefense=90, habitatId=9}
+Pokemon{name='lombre', health=60, attack=50, defense=50, stars=2, types=[water, grass], speed=50, specialAttack=60, specialDefense=70, habitatId=9}
+Pokemon{name='ludicolo', health=80, attack=70, defense=70, stars=3, types=[water, grass], speed=70, specialAttack=90, specialDefense=100, habitatId=9}
+Pokemon{name='masquerain', health=70, attack=60, defense=62, stars=3, types=[bug, flying], speed=80, specialAttack=100, specialDefense=82, habitatId=9}
+Pokemon{name='barboach', health=50, attack=48, defense=43, stars=2, types=[water, ground], speed=60, specialAttack=46, specialDefense=41, habitatId=9}
+Pokemon{name='corphish', health=43, attack=80, defense=65, stars=2, types=[water], speed=35, specialAttack=50, specialDefense=35, habitatId=9}
+Pokemon{name='anorith', health=45, attack=95, defense=50, stars=3, types=[rock, bug], speed=75, specialAttack=40, specialDefense=50, habitatId=9}
+Pokemon{name='feebas', health=20, attack=15, defense=20, stars=1, types=[water], speed=80, specialAttack=10, specialDefense=55, habitatId=9}
+Pokemon{name='whiscash', health=110, attack=78, defense=73, stars=3, types=[water, ground], speed=60, specialAttack=76, specialDefense=71, habitatId=9}
+Pokemon{name='crawdaunt', health=63, attack=120, defense=85, stars=3, types=[water, dark], speed=55, specialAttack=90, specialDefense=55, habitatId=9}
+Pokemon{name='armaldo', health=75, attack=125, defense=100, stars=3, types=[rock, bug], speed=45, specialAttack=70, specialDefense=80, habitatId=9}
+Pokemon{name='milotic', health=95, attack=60, defense=79, stars=4, types=[water], speed=81, specialAttack=100, specialDefense=125, habitatId=9}
+Pokemon{name='latias', health=80, attack=80, defense=90, stars=5, types=[dragon, psychic], speed=110, specialAttack=110, specialDefense=130, habitatId=9}
+Pokemon{name='latios', health=80, attack=90, defense=80, stars=5, types=[dragon, psychic], speed=110, specialAttack=130, specialDefense=110, habitatId=9}
